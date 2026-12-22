@@ -1,0 +1,147 @@
+{
+  "profils": [
+    [
+      "Combine",
+      51
+    ],
+    [
+      "Résistance",
+      53
+    ],
+    [
+      "Xen",
+      57
+    ],
+    [
+      "Communs Combine / Résistance",
+      8
+    ],
+    [
+      "Faune sauvage",
+      24
+    ]
+  ],
+  "regles": [
+    [
+      "Retenu",
+      134
+    ],
+    [
+      "Provisoire",
+      154
+    ],
+    [
+      "Essai",
+      53
+    ],
+    [
+      "Historique",
+      8
+    ],
+    [
+      "Référence",
+      13
+    ]
+  ],
+  "recherche": [
+    {
+      "id": "C1",
+      "nom": "Infanterie",
+      "pre": "0"
+    },
+    {
+      "id": "C2",
+      "nom": "Drones et logistique",
+      "pre": "0"
+    },
+    {
+      "id": "C3",
+      "nom": "Fortification lourde",
+      "pre": "C1"
+    },
+    {
+      "id": "C4",
+      "nom": "Élite et appui aérien",
+      "pre": "C3"
+    },
+    {
+      "id": "C5",
+      "nom": "Synths",
+      "pre": "C2"
+    },
+    {
+      "id": "C6",
+      "nom": "Biomécanique lourde",
+      "pre": "C5"
+    },
+    {
+      "id": "R1",
+      "nom": "Ingénierie",
+      "pre": "0"
+    },
+    {
+      "id": "R2",
+      "nom": "Physique appliquée",
+      "pre": "R1"
+    },
+    {
+      "id": "R3",
+      "nom": "Mobilité",
+      "pre": "R1"
+    },
+    {
+      "id": "R4",
+      "nom": "Dispositif Magnusson",
+      "pre": "R2"
+    },
+    {
+      "id": "R5",
+      "nom": "Protection HEV",
+      "pre": "R2"
+    },
+    {
+      "id": "R6",
+      "nom": "Prototypes avancés",
+      "pre": "R5"
+    },
+    {
+      "id": "X1",
+      "nom": "Colonisation",
+      "pre": "0"
+    },
+    {
+      "id": "X2",
+      "nom": "Prédation",
+      "pre": "X1"
+    },
+    {
+      "id": "X3",
+      "nom": "Réseau souterrain",
+      "pre": "X1"
+    },
+    {
+      "id": "X4",
+      "nom": "Défense de colonie",
+      "pre": "X1"
+    },
+    {
+      "id": "X5",
+      "nom": "Canalisation",
+      "pre": "X2"
+    },
+    {
+      "id": "X6",
+      "nom": "Gigantisme",
+      "pre": "X4"
+    }
+  ],
+  "controles": {
+    "n": 16,
+    "pleinMs": 4870.475299999998,
+    "cibleMs": 1915.0434,
+    "gain": 60.68056437941487,
+    "medianePleine": 308.0147999999999,
+    "medianeCible": 112.69419999999991,
+    "executes": 24
+  }
+}
