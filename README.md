@@ -1,20 +1,31 @@
 # Natural Slop
-**Trois factions, deux échelles de jeu.** Pendant que les combattants disputent le terrain en vue subjective, un commandant par camp développe la base et choisit les recherches qui orienteront la bataille.
 
-Projet communautaire en conception pour Source SDK 2013. Le format visé est de **33 joueurs par camp**, commandants compris. La capacité réseau et la cible de 120 images/s restent à tester.
+[Explore the project](https://t-h-i-b-a-u-l-t.github.io/NaturalSlop/) · [Français](#français) · [JSON](statistiques.json) · [AI / IA](AI.md)
 
-## Explorer le projet
-Téléchargez puis ouvrez [index.html](index.html) dans un navigateur. Les graphiques et les trois arbres de recherche fonctionnent hors ligne.
+**Three factions fight for the rifts.** On the ground, you fight in first person. One commander per faction develops the base and chooses a research path. The Combine has two independent chains, the Resistance starts with engineering and Xen branches out from colonization.
 
-| Inventaire de conception | Volume |
-|---|---:|
-| Règles documentées, tous statuts confondus | 362 |
-| Règles retenues | 134 |
-| Profils recensés, faune et profils communs compris | 193 |
-| Recherches envisagées | 18 |
+This community project targets Source SDK 2013. Three teams of 33 including commanders and 120 FPS are goals awaiting in-game tests. No playable build, SDK or game assets are distributed here.
 
-Les [données du tableau](statistiques.json) incluent aussi les durées cumulées de 16 comparaisons de contrôles documentaires. Le gain se calcule par 1 − durée ciblée / durée complète. Ces mesures concernent les outils de développement.
+The 22 December 2026 snapshot covers **193 profiles, 362 rules (134 adopted) and 18 proposed technologies**. Open [index.html](index.html) locally to explore the charts offline. To suggest a test in a GitHub issue, include a research ID and a scenario.
 
-Cette vitrine ne contient ni version jouable, ni SDK, ni ressources du jeu. Pour discuter d’une branche de recherche, indiquez son identifiant et le scénario que vous souhaitez tester dans une issue.
+Unofficial project unaffiliated with Valve. All trademarks and fictional settings belong to their respective owners.
 
-Projet amateur non officiel, sans affiliation avec Valve. Les marques et univers cités restent la propriété de leurs titulaires.
+## Français
+
+[Explorer le projet en français](https://t-h-i-b-a-u-l-t.github.io/NaturalSlop/#fr) · [Données](statistiques.json) · [Guide IA](AI.md)
+
+**Trois factions se disputent les failles.** Sur le terrain, vous combattez en première personne. Un commandant par camp développe la base et choisit les recherches. Le Combine dispose de deux chaînes indépendantes, la Résistance commence par l’ingénierie et Xen se développe à partir de la colonisation.
+
+Ce projet communautaire vise Source SDK 2013. Trois équipes de 33, commandants compris, et 120 images/s restent des objectifs à tester en jeu. Cette vitrine ne distribue ni version jouable, ni SDK, ni ressources du jeu.
+
+L’instantané du 22 décembre 2026 recense **193 profils, 362 règles dont 134 retenues et 18 recherches envisagées**. Ouvrez [index.html](index.html#fr) en local pour explorer les graphiques hors ligne. Pour proposer un test dans une issue GitHub, précisez l’identifiant de recherche et le scénario.
+
+Projet amateur non officiel sans affiliation avec Valve. Les marques et univers cités restent la propriété de leurs titulaires.
+
+## Production · 8 weeks / 8 semaines
+
+[English charts](https://t-h-i-b-a-u-l-t.github.io/NaturalSlop/#en-production) · [Graphiques en français](https://t-h-i-b-a-u-l-t.github.io/NaturalSlop/#fr-production)
+
+In `statistiques.json`, `production.semaines` covers seven previous calendar weeks and the current week through `dateUTC`. Counts include tooling and GameSKILL. Null means missing records. Reviews are individual opinions, not releases.
+
+Dans `statistiques.json`, `production.semaines` inclut les sept semaines précédentes et la semaine en cours jusqu’à `dateUTC`. Le registre inclut les outils et GameSKILL. Null indique une absence de données. Chaque avis correspond à une évaluation individuelle. Les groupes design, tools, docs, process et other répartissent les missions par type.
