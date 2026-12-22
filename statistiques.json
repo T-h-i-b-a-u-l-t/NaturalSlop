@@ -208,8 +208,8 @@
         "fin": "2026-12-22",
         "missions": 21,
         "avis": 44,
-        "prompts": 101,
-        "minutes": 592
+        "prompts": 102,
+        "minutes": 594
       }
     ],
     "groupes": {
@@ -268,8 +268,8 @@
         "date": "2026-12-22",
         "missions": 17,
         "avis": 34,
-        "prompts": 43,
-        "minutes": 273
+        "prompts": 44,
+        "minutes": 274
       }
     ],
     "travail": {
@@ -277,10 +277,10 @@
       "seuilMinutes": 30,
       "minutesParIsole": 20,
       "promptsIsoles": 9,
-      "minutesCumulees": 1251,
-      "promptsCumules": 195,
-      "minutes8semaines": 1251,
-      "prompts8semaines": 195,
+      "minutesCumulees": 1252,
+      "promptsCumules": 196,
+      "minutes8semaines": 1252,
+      "prompts8semaines": 196,
       "jours8semaines": 7
     }
   }
