@@ -151,49 +151,65 @@
         "debut": "2026-11-02",
         "fin": "2026-11-08",
         "missions": null,
-        "avis": null
+        "avis": null,
+        "prompts": null,
+        "minutes": null
       },
       {
         "debut": "2026-11-09",
         "fin": "2026-11-15",
         "missions": null,
-        "avis": null
+        "avis": null,
+        "prompts": null,
+        "minutes": null
       },
       {
         "debut": "2026-11-16",
         "fin": "2026-11-22",
         "missions": null,
-        "avis": null
+        "avis": null,
+        "prompts": null,
+        "minutes": null
       },
       {
         "debut": "2026-11-23",
         "fin": "2026-11-29",
         "missions": null,
-        "avis": null
+        "avis": null,
+        "prompts": null,
+        "minutes": null
       },
       {
         "debut": "2026-11-30",
         "fin": "2026-12-06",
         "missions": null,
-        "avis": null
+        "avis": null,
+        "prompts": null,
+        "minutes": null
       },
       {
         "debut": "2026-12-07",
         "fin": "2026-12-13",
         "missions": null,
-        "avis": null
+        "avis": null,
+        "prompts": null,
+        "minutes": null
       },
       {
         "debut": "2026-12-14",
         "fin": "2026-12-20",
         "missions": null,
-        "avis": null
+        "avis": null,
+        "prompts": 94,
+        "minutes": 659
       },
       {
         "debut": "2026-12-21",
         "fin": "2026-12-22",
         "missions": 21,
-        "avis": 44
+        "avis": 44,
+        "prompts": 101,
+        "minutes": 592
       }
     ],
     "groupes": {
@@ -207,15 +223,65 @@
     "avis": 44,
     "joursActifs": [
       {
+        "date": "2026-12-15",
+        "missions": null,
+        "avis": null,
+        "prompts": 9,
+        "minutes": 88
+      },
+      {
+        "date": "2026-12-16",
+        "missions": null,
+        "avis": null,
+        "prompts": 27,
+        "minutes": 221
+      },
+      {
+        "date": "2026-12-18",
+        "missions": null,
+        "avis": null,
+        "prompts": 20,
+        "minutes": 131
+      },
+      {
+        "date": "2026-12-19",
+        "missions": null,
+        "avis": null,
+        "prompts": 34,
+        "minutes": 209
+      },
+      {
+        "date": "2026-12-20",
+        "missions": null,
+        "avis": null,
+        "prompts": 4,
+        "minutes": 10
+      },
+      {
         "date": "2026-12-21",
         "missions": 4,
-        "avis": 10
+        "avis": 10,
+        "prompts": 58,
+        "minutes": 320
       },
       {
         "date": "2026-12-22",
         "missions": 17,
-        "avis": 34
+        "avis": 34,
+        "prompts": 43,
+        "minutes": 273
       }
-    ]
+    ],
+    "travail": {
+      "depuis": "2026-12-15",
+      "seuilMinutes": 30,
+      "minutesParIsole": 20,
+      "promptsIsoles": 9,
+      "minutesCumulees": 1251,
+      "promptsCumules": 195,
+      "minutes8semaines": 1251,
+      "prompts8semaines": 195,
+      "jours8semaines": 7
+    }
   }
 }
