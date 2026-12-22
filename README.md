@@ -29,3 +29,9 @@ Projet amateur non officiel sans affiliation avec Valve. Les marques et univers 
 In `statistiques.json`, `production.semaines` covers seven previous calendar weeks and the current week through `dateUTC`. Counts include tooling and GameSKILL. Null means missing records. Reviews are individual opinions, not releases.
 
 Dans `statistiques.json`, `production.semaines` inclut les sept semaines précédentes et la semaine en cours jusqu’à `dateUTC`. Le registre inclut les outils et GameSKILL. Null indique une absence de données. Chaque avis correspond à une évaluation individuelle. Les groupes design, tools, docs, process et other répartissent les missions par type.
+
+### Estimated hours / Heures estimées
+
+`production.travail` reports cumulative and eight-week totals in minutes. Sort unique prompt timestamps across project threads and add only consecutive gaps of at most 30 minutes. Split at UTC midnight before rounding each aggregate separately. Short waits may count. A prompt without a neighbour within 30 minutes on either side adds 20 minutes to its UTC date. This is an estimate of conversational activity, not payroll time. Earlier weeks have no review data before 2026-12-21.
+
+Les durées cumulées et sur huit semaines sont en minutes. Les horodatages des prompts du projet sont fusionnés et dédoublonnés. Seuls les intervalles consécutifs de 30 minutes au plus sont additionnés, répartis à minuit UTC puis arrondis séparément. Les attentes courtes peuvent compter. Un prompt sans voisin dans les 30 minutes avant ou après ajoute 20 minutes à sa date UTC. Les revues ne sont documentées qu’à partir du 21 décembre 2026. Les horodatages individuels restent privés.
