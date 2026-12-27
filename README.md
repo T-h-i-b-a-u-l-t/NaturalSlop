@@ -10,6 +10,8 @@ The 22 December 2026 snapshot covers **193 profiles, 362 rules (134 adopted) and
 
 Unofficial project unaffiliated with Valve. All trademarks and fictional settings belong to their respective owners.
 
+First 3D milestone · A script created, reopened and checked a Blender test mesh. Next engineering milestone: compile the unmodified SDK and connect a client to a local server. No playable build is available yet.
+
 ## Français
 
 [Explorer le projet en français](https://t-h-i-b-a-u-l-t.github.io/NaturalSlop/#fr) · [Données](statistiques.json) · [Guide IA](AI.md)
@@ -21,6 +23,10 @@ Ce projet communautaire vise Source SDK 2013. Trois équipes de 33, commandants 
 L’instantané du 22 décembre 2026 recense **193 profils, 362 règles dont 134 retenues et 18 recherches envisagées**. Ouvrez [index.html](index.html#fr) en local pour explorer les graphiques hors ligne. Pour proposer un test dans une issue GitHub, précisez l’identifiant de recherche et le scénario.
 
 Projet amateur non officiel sans affiliation avec Valve. Les marques et univers cités restent la propriété de leurs titulaires.
+
+Premier jalon 3D · Un gabarit créé avec Blender a été rouvert et contrôlé par script. Prochaine étape technique : compiler le SDK intact et connecter un client au serveur local. Aucun jeu téléchargeable à ce stade.
+
+[GameSKILL v0.16](https://github.com/T-h-i-b-a-u-l-t/GameSKILL/releases/tag/v0.16) · 20 métiers / roles · 8 spécialisations / specializations
 
 ## Production · 8 weeks / 8 semaines
 

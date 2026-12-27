@@ -283,5 +283,18 @@
       "prompts8semaines": 196,
       "jours8semaines": 7
     }
+  },
+  "publication": {
+    "date": "2026-12-27",
+    "type": "documentation",
+    "playable": false,
+    "roles": 20,
+    "specializations": 8,
+    "blender": {
+      "version": "5.3.1",
+      "triangles": 12,
+      "reopened": true,
+      "engineImportVerified": false
+    }
   }
 }

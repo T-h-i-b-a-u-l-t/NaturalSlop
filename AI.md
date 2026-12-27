@@ -1,4 +1,4 @@
-# Natural Slop · 2026-12-22
+# Natural Slop · 2026-12-27
 
 [Overview / Présentation](README.md) · [Source JSON](statistiques.json) · [EN](index.html) · [FR](index.html#fr)
 
@@ -37,3 +37,5 @@ Dans `statistiques.json`, `production.semaines` inclut les sept semaines précé
 `production.travail` reports cumulative and eight-week totals in minutes. Sort unique prompt timestamps across project threads and add only consecutive gaps of at most 30 minutes. Split at UTC midnight before rounding each aggregate separately. Short waits may count. A prompt without a neighbour within 30 minutes on either side adds 20 minutes to its UTC date. This is an estimate of conversational activity, not payroll time. Earlier weeks have no review data before 2026-12-21.
 
 Les durées cumulées et sur huit semaines sont en minutes. Les horodatages des prompts du projet sont fusionnés et dédoublonnés. Seuls les intervalles consécutifs de 30 minutes au plus sont additionnés, répartis à minuit UTC puis arrondis séparément. Les attentes courtes peuvent compter. Un prompt sans voisin dans les 30 minutes avant ou après ajoute 20 minutes à sa date UTC. Les revues ne sont documentées qu’à partir du 21 décembre 2026. Les horodatages individuels restent privés.
+
+The publication field describes a documentation snapshot. Blender verification does not establish engine compatibility. / Le champ publication décrit la vitrine. Le test Blender ne valide pas l’intégration moteur.
